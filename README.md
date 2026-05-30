@@ -8,6 +8,12 @@ The goal of this project is to learn workflow orchestration patterns commonly us
 
 ---
 
+## Demo
+
+![Workflow Demo](assets/workflow-demo.png)
+
+---
+
 ## Features
 
 * Intent Classification using LLMs
